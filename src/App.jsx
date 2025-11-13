@@ -484,9 +484,10 @@ Message : ${message || "—"}
   className="text-center max-w-md mx-auto px-4 sm:px-0"
 >
 
-  <h1 className="text-5xl sm:text-6xl font-playfair luxury-title mb-6 leading-tight">
-    {t.hero.title}
-  </h1>
+<h1 className="text-3xl sm:text-4xl md:text-5xl font-playfair luxury-title mb-6 leading-tight">
+  {t.hero.title}
+</h1>
+
   <p className="text-zinc-300 text-lg mb-10 leading-relaxed">
     {t.hero.sub}
   </p>
@@ -597,7 +598,7 @@ Message : ${message || "—"}
   <div className="section">
     <motion.h2
       {...fade()}
-      className="text-4xl font-playfair luxury-title mb-16 text-center"
+      className="text-3xl sm:text-4xl font-playfair luxury-title mb-16 text-center"
     >
       {t.services}
     </motion.h2>
@@ -646,7 +647,7 @@ Message : ${message || "—"}
         className="rounded-3xl img-halo-strong w-full"
       />
       <motion.div {...fade(.15)}>
-        <h3 className="text-4xl font-playfair luxury-title mb-6 flex items-center gap-2">
+        <h3 className="text-3xl sm:text-4xl font-playfair luxury-title mb-6 flex items-center gap-2">
           <Globe className="text-[var(--gold)]" /> {t.europe.title}
         </h3>
         <p className="text-zinc-300 mb-6">{t.europe.text}</p>
@@ -664,7 +665,7 @@ Message : ${message || "—"}
     {/* --- Ligne 2 : Accessible 24/24 (inversé pour effet croisé) --- */}
     <div className="grid lg:grid-cols-2 gap-12 items-center">
       <motion.div {...fade(.15)} className="order-2 lg:order-1">
-        <h3 className="text-4xl font-playfair luxury-title mb-6">
+        <h3 className="text-3xl sm:text-4xl font-playfair luxury-title mb-6">
           {t.access.title}
         </h3>
         <ul className="space-y-3 text-zinc-300 leading-relaxed">
@@ -696,7 +697,7 @@ Message : ${message || "—"}
       {/* FLEET */}
       <section id="vehicules" className="py-20 bg-[#0e0e0e]">
         <div className="section">
-          <motion.h2 {...fade()} className="text-4xl font-playfair luxury-title mb-10">{t.fleet}</motion.h2>
+          <motion.h2 {...fade()} className="text-3xl sm:text-4xl font-playfair luxury-title mb-10">{t.fleet}</motion.h2>
           <div className="grid md:grid-cols-3 gap-8">
             {t.fleetCards.map((c, i) => (
               <ServiceCard key={i} img={c.img} title={c.t} text={c.d} delay={.1 + i*0.1} />
@@ -717,7 +718,7 @@ Message : ${message || "—"}
     </motion.div>
 
     <motion.div {...fade(.15)}>
-      <h2 className="text-4xl font-playfair luxury-title mb-4">
+      <h2 className="text-3xl sm:text-4xl font-playfair luxury-title mb-4">
         {t.chauffeurs}
       </h2>
       <p className="text-zinc-400 mb-6">{t.chauffeursLead}</p>
@@ -748,7 +749,7 @@ Message : ${message || "—"}
 <section id="prestige" className="py-24 bg-black/90">
   <div className="section grid lg:grid-cols-2 gap-10 items-center">
     <motion.div {...fade()}>
-      <h3 className="text-4xl font-playfair luxury-title mb-6">Une prestation haut de gamme</h3>
+      <h3 className="text-3xl sm:text-4xl font-playfair luxury-title mb-6">Une prestation haut de gamme</h3>
       <p className="text-zinc-300 mb-6 leading-relaxed">
         Chaque détail compte pour votre confort : nos véhicules sont équipés de tout ce qui fait la différence
         lors de vos trajets professionnels ou personnels.
@@ -798,7 +799,7 @@ Message : ${message || "—"}
       </motion.div>
 
       <motion.div {...fade(.1)} className="order-2 lg:order-2 text-center lg:text-left">
-        <h2 className="text-4xl font-playfair luxury-title mb-4">{t.about}</h2>
+        <h2 className="text-3xl sm:text-4xl font-playfair luxury-title mb-4">{t.about}</h2>
         <p className="text-zinc-300 leading-relaxed mb-6">{t.aboutText}</p>
         <div className="grid sm:grid-cols-2 gap-3 text-sm max-w-md mx-auto lg:mx-0">
           <span className="badge"><ShieldCheck className="w-4 h-4 text-[var(--gold)]"/> Chauffeur pro</span>
@@ -810,7 +811,7 @@ Message : ${message || "—"}
     </div>
 
     {/* --- AVIS CLIENTS LUXE --- */}
-    <motion.h3 {...fade(.2)} className="text-3xl font-playfair luxury-title text-center mb-12">
+    <motion.h3 {...fade(.2)} className="text-3xl sm:text-4xl font-playfair luxury-title text-center mb-12">
       {t.reviewsTitle}
     </motion.h3>
 
@@ -879,7 +880,7 @@ Message : ${message || "—"}
   <div className="absolute inset-0 bg-gradient-to-b from-[#0b0b0b] via-black to-[#0b0b0b] opacity-95 pointer-events-none" />
 
   <div className="section relative z-10 max-w-4xl mx-auto">
-    <motion.h2 {...fade()} className="text-4xl font-playfair luxury-title mb-12 text-center">
+    <motion.h2 {...fade()} className="text-3xl sm:text-4xl font-playfair luxury-title mb-12 text-center">
       {t.faqTitle}
     </motion.h2>
 
